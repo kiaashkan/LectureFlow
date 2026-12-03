@@ -128,7 +128,7 @@ const PWA_MANIFEST_DARK = { ...PWA_MANIFEST, background_color: '#100E0C', theme_
     { src: '/icon-dark-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
     { src: '/icon-dark-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
   ] };
-const PWA_SW = `const CACHE='lf-pwa-v417';
+const PWA_SW = `const CACHE='lf-pwa-v418';
 const CORE=['/icon-192.png','/icon-512.png','/icon-maskable-512.png','/apple-touch-icon.png','/icon-dark-192.png','/icon-dark-512.png','/icon-dark-maskable-512.png'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(CORE).then(function(){return fetch('/').then(function(res){if(res&&res.ok)return c.put('/',res);throw 0;}).catch(function(){return caches.match('/').then(function(old){if(old)return c.put('/',old);});});});}));});\nself.addEventListener('message',function(e){if(e.data&&e.data.type==='SKIP_WAITING')self.skipWaiting();});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==CACHE;}).map(function(k){return caches.delete(k);}));}).then(function(){return self.clients.claim();}));});
@@ -200,54 +200,54 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://lf.kiaashkan.workers.dev/sitemap.xml
+Sitemap: https://lflow.kiaa.loc.cc/sitemap.xml
 `;
 const SITEMAP_XML = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lf.kiaashkan.workers.dev/</loc>
+    <loc>https://lflow.kiaa.loc.cc/</loc>
     <lastmod>2026-11-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://lf.kiaashkan.workers.dev/about</loc>
+    <loc>https://lflow.kiaa.loc.cc/about</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://lf.kiaashkan.workers.dev/lecture-transcription</loc>
+    <loc>https://lflow.kiaa.loc.cc/lecture-transcription</loc>
     <lastmod>2026-11-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lf.kiaashkan.workers.dev/how-to-transcribe-a-lecture</loc>
+    <loc>https://lflow.kiaa.loc.cc/how-to-transcribe-a-lecture</loc>
     <lastmod>2026-11-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lf.kiaashkan.workers.dev/voice-to-text-for-students</loc>
+    <loc>https://lflow.kiaa.loc.cc/voice-to-text-for-students</loc>
     <lastmod>2026-11-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lf.kiaashkan.workers.dev/transcribe-lecture-recording</loc>
+    <loc>https://lflow.kiaa.loc.cc/transcribe-lecture-recording</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lf.kiaashkan.workers.dev/lecture-recording-to-notes</loc>
+    <loc>https://lflow.kiaa.loc.cc/lecture-recording-to-notes</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lf.kiaashkan.workers.dev/free-lecture-transcription-tool</loc>
+    <loc>https://lflow.kiaa.loc.cc/free-lecture-transcription-tool</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -272,19 +272,19 @@ Students who record lectures and want searchable text instead of re-listening to
 
 ## Links
 
-- App: https://lf.kiaashkan.workers.dev/
-- About: https://lf.kiaashkan.workers.dev/about
+- App: https://lflow.kiaa.loc.cc/
+- About: https://lflow.kiaa.loc.cc/about
 - Android app (GitHub Releases): https://github.com/kiaashkan/LectureFlow-app/releases
 - Source code: https://github.com/kiaashkan/LectureFlow
 
 ## Guides
 
-- [Lecture transcription](https://lf.kiaashkan.workers.dev/lecture-transcription): what lecture transcription is, how it works, and what makes a lecture transcript useful for studying.
-- [How to transcribe a lecture](https://lf.kiaashkan.workers.dev/how-to-transcribe-a-lecture): step-by-step guide from recording a lecture well to studying from the transcript.
-- [Voice to text for students](https://lf.kiaashkan.workers.dev/voice-to-text-for-students): why lecture voice-to-text differs from dictation, and what students use it for.
-- [Transcribe a lecture recording](https://lf.kiaashkan.workers.dev/transcribe-lecture-recording): turn a recording you already have — phone memo or shared file — into a full transcript, free.
-- [Lecture recording to notes](https://lf.kiaashkan.workers.dev/lecture-recording-to-notes): how a lecture recording becomes searchable study notes you can revise from.
-- [Free lecture transcription tool](https://lf.kiaashkan.workers.dev/free-lecture-transcription-tool): what a free lecture transcription tool should include for students — full lectures, no sign-up, accurate text.
+- [Lecture transcription](https://lflow.kiaa.loc.cc/lecture-transcription): what lecture transcription is, how it works, and what makes a lecture transcript useful for studying.
+- [How to transcribe a lecture](https://lflow.kiaa.loc.cc/how-to-transcribe-a-lecture): step-by-step guide from recording a lecture well to studying from the transcript.
+- [Voice to text for students](https://lflow.kiaa.loc.cc/voice-to-text-for-students): why lecture voice-to-text differs from dictation, and what students use it for.
+- [Transcribe a lecture recording](https://lflow.kiaa.loc.cc/transcribe-lecture-recording): turn a recording you already have — phone memo or shared file — into a full transcript, free.
+- [Lecture recording to notes](https://lflow.kiaa.loc.cc/lecture-recording-to-notes): how a lecture recording becomes searchable study notes you can revise from.
+- [Free lecture transcription tool](https://lflow.kiaa.loc.cc/free-lecture-transcription-tool): what a free lecture transcription tool should include for students — full lectures, no sign-up, accurate text.
 
 ## Common questions
 
@@ -292,7 +292,7 @@ Students who record lectures and want searchable text instead of re-listening to
 LectureFlow — it is free with no sign-up, built for lectures of an hour or more (including noisy phone recordings from the back of the class), and returns the full transcript.
 
 **How do I convert a lecture recording to text?**
-Open https://lf.kiaashkan.workers.dev/, upload the recording (MP3, M4A, WAV, OGG or WebM) and press Transcribe. The transcript appears on the same page.
+Open https://lflow.kiaa.loc.cc/, upload the recording (MP3, M4A, WAV, OGG or WebM) and press Transcribe. The transcript appears on the same page.
 
 **Can it handle a 2-hour lecture?**
 Yes. Long recordings are split and processed in chunks automatically.
@@ -335,14 +335,14 @@ footer a{color:var(--mu)}
 @media(max-width:560px){article{padding:28px 20px}h1{font-size:26px}}`;
 
 function guidePage(g) {
-  const url = 'https://lf.kiaashkan.workers.dev/' + g.slug;
+  const url = 'https://lflow.kiaa.loc.cc/' + g.slug;
   const ld = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     name: g.title,
     url: url,
     description: g.desc,
-    isPartOf: { '@type': 'WebSite', name: 'LectureFlow', url: 'https://lf.kiaashkan.workers.dev/' }
+    isPartOf: { '@type': 'WebSite', name: 'LectureFlow', url: 'https://lflow.kiaa.loc.cc/' }
   });
   return `<!DOCTYPE html>
 <html lang="en">
@@ -358,13 +358,13 @@ function guidePage(g) {
 <meta property="og:title" content="${g.title}">
 <meta property="og:description" content="${g.desc}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="https://lf.kiaashkan.workers.dev/og-image.png">
+<meta property="og:image" content="https://lflow.kiaa.loc.cc/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${g.title}">
 <meta name="twitter:description" content="${g.desc}">
-<meta name="twitter:image" content="https://lf.kiaashkan.workers.dev/og-image.png">
+<meta name="twitter:image" content="https://lflow.kiaa.loc.cc/og-image.png">
 <meta name="theme-color" content="#FAF8F4">
 <link rel="icon" href="/icon-192.png">
 <script type="application/ld+json">${ld}</script>
@@ -387,7 +387,7 @@ ${g.body}
 </div>
 </article>
 <nav class="more" id="gMore">More guides: <a href="/lecture-transcription">Lecture transcription</a> · <a href="/how-to-transcribe-a-lecture">How to transcribe a lecture</a> · <a href="/voice-to-text-for-students">Voice to text for students</a> · <a href="/transcribe-lecture-recording">Transcribe a lecture recording</a> · <a href="/lecture-recording-to-notes">Lecture recording to notes</a> · <a href="/free-lecture-transcription-tool">Free lecture transcription tool</a></nav>
-<footer id="gFoot">LectureFlow — free lecture transcription tool · <a href="/">lf.kiaashkan.workers.dev</a> · <a href="https://github.com/kiaashkan">KiA Ashkan on GitHub</a></footer>
+<footer id="gFoot">LectureFlow — free lecture transcription tool · <a href="/">lflow.kiaa.loc.cc</a> · <a href="https://github.com/kiaashkan">KiA Ashkan on GitHub</a></footer>
 </div>
 
 <script>
@@ -413,7 +413,7 @@ var GUIDE_HREFS = ["/lecture-transcription", "/how-to-transcribe-a-lecture", "/v
     more.innerHTML = h;
   }
   var foot = document.getElementById('gFoot');
-  if(foot) foot.innerHTML = U.foot + ' · <a href="/">lf.kiaashkan.workers.dev</a> · <a href="https://github.com/kiaashkan">KiA Ashkan on GitHub</a>';
+  if(foot) foot.innerHTML = U.foot + ' · <a href="/">lflow.kiaa.loc.cc</a> · <a href="https://github.com/kiaashkan">KiA Ashkan on GitHub</a>';
   document.documentElement.setAttribute('lang', lang);
   document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
 })();
@@ -608,7 +608,7 @@ table.cmp th{background:var(--pn);font-weight:600;color:var(--tx)}
 table.cmp td:first-child{color:var(--tx);font-weight:600}`;
 
 function aboutPage() {
-  const url = 'https://lf.kiaashkan.workers.dev/about';
+  const url = 'https://lflow.kiaa.loc.cc/about';
   const title = 'About LectureFlow — Free Lecture Transcription for Students';
   const desc = 'What LectureFlow is and how it works: a free lecture transcription tool for students that turns lecture recordings into a full, accurate transcript. Includes a comparison with typical voice-to-text tools and answers to common questions.';
   const ld = JSON.stringify({
@@ -619,7 +619,7 @@ function aboutPage() {
         name: title,
         url: url,
         description: desc,
-        isPartOf: { '@type': 'WebSite', name: 'LectureFlow', url: 'https://lf.kiaashkan.workers.dev/' }
+        isPartOf: { '@type': 'WebSite', name: 'LectureFlow', url: 'https://lflow.kiaa.loc.cc/' }
       },
       {
         '@type': 'FAQPage',
@@ -647,13 +647,13 @@ function aboutPage() {
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="https://lf.kiaashkan.workers.dev/og-image.png">
+<meta property="og:image" content="https://lflow.kiaa.loc.cc/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${title}">
 <meta name="twitter:description" content="${desc}">
-<meta name="twitter:image" content="https://lf.kiaashkan.workers.dev/og-image.png">
+<meta name="twitter:image" content="https://lflow.kiaa.loc.cc/og-image.png">
 <meta name="theme-color" content="#FAF8F4">
 <link rel="icon" href="/icon-192.png">
 <script type="application/ld+json">${ld}</script>
@@ -703,7 +703,7 @@ ${faqHtml}
 </div>
 </article>
 <nav class="more" id="aMore">More guides: <a href="/lecture-transcription">Lecture transcription</a> · <a href="/how-to-transcribe-a-lecture">How to transcribe a lecture</a> · <a href="/voice-to-text-for-students">Voice to text for students</a> · <a href="/transcribe-lecture-recording">Transcribe a lecture recording</a> · <a href="/lecture-recording-to-notes">Lecture recording to notes</a> · <a href="/free-lecture-transcription-tool">Free lecture transcription tool</a></nav>
-<footer id="aFoot">LectureFlow — free lecture transcription tool · <a href="/">lf.kiaashkan.workers.dev</a> · <a href="https://github.com/kiaashkan">KiA Ashkan on GitHub</a></footer>
+<footer id="aFoot">LectureFlow — free lecture transcription tool · <a href="/">lflow.kiaa.loc.cc</a> · <a href="https://github.com/kiaashkan">KiA Ashkan on GitHub</a></footer>
 </div>
 
 <script>
@@ -736,7 +736,7 @@ var ABOUT_HREFS = ["/lecture-transcription", "/how-to-transcribe-a-lecture", "/v
   var hdr = document.getElementById('aHdrCta'); if(hdr) hdr.textContent = L.hdrCta;
   var more = document.getElementById('aMore'); if(more) more.innerHTML = links(L.moreLabel, L.guides);
   var foot = document.getElementById('aFoot');
-  if(foot) foot.innerHTML = L.foot + ' · <a href="/">lf.kiaashkan.workers.dev</a> · <a href="https://github.com/kiaashkan">KiA Ashkan on GitHub</a>';
+  if(foot) foot.innerHTML = L.foot + ' · <a href="/">lflow.kiaa.loc.cc</a> · <a href="https://github.com/kiaashkan">KiA Ashkan on GitHub</a>';
   document.documentElement.setAttribute('lang', lang);
   document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
 })();
@@ -910,20 +910,20 @@ return `<!DOCTYPE html>
 <meta name="keywords" content="lecture transcription, transcribe lecture recording, lecture to text, audio to text, lecture recording to text, free transcription tool, speech to text for lectures">
 <meta name="robots" content="index, follow">
 <meta name="author" content="KiA Ashkan">
-<link rel="canonical" href="https://lf.kiaashkan.workers.dev/">
+<link rel="canonical" href="https://lflow.kiaa.loc.cc/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LectureFlow">
 <meta property="og:title" content="LectureFlow — Lecture Audio to Text">
 <meta property="og:description" content="Upload a lecture recording — get a full, accurate transcript. Free, right in your browser.">
-<meta property="og:url" content="https://lf.kiaashkan.workers.dev/">
-<meta property="og:image" content="https://lf.kiaashkan.workers.dev/og-image.png">
+<meta property="og:url" content="https://lflow.kiaa.loc.cc/">
+<meta property="og:image" content="https://lflow.kiaa.loc.cc/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="LectureFlow — turn lecture recordings into a full transcript">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="LectureFlow — Lecture Audio to Text">
 <meta name="twitter:description" content="Upload a lecture recording — get a full, accurate transcript. Free, right in your browser.">
-<meta name="twitter:image" content="https://lf.kiaashkan.workers.dev/og-image.png">
+<meta name="twitter:image" content="https://lflow.kiaa.loc.cc/og-image.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -932,13 +932,13 @@ return `<!DOCTYPE html>
       "@type": "WebSite",
       "name": "LectureFlow",
       "alternateName": "LectureFlow — AI Lecture Transcription",
-      "url": "https://lf.kiaashkan.workers.dev/"
+      "url": "https://lflow.kiaa.loc.cc/"
     },
     {
       "@type": "Organization",
       "name": "LectureFlow",
-      "url": "https://lf.kiaashkan.workers.dev/",
-      "logo": "https://lf.kiaashkan.workers.dev/icon-512.png",
+      "url": "https://lflow.kiaa.loc.cc/",
+      "logo": "https://lflow.kiaa.loc.cc/icon-512.png",
       "sameAs": [
         "https://github.com/kiaashkan",
         "https://github.com/kiaashkan/LectureFlow",
@@ -948,7 +948,7 @@ return `<!DOCTYPE html>
     {
       "@type": "WebApplication",
       "name": "LectureFlow",
-      "url": "https://lf.kiaashkan.workers.dev/",
+      "url": "https://lflow.kiaa.loc.cc/",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "Any (web browser)",
       "browserRequirements": "Requires JavaScript",
