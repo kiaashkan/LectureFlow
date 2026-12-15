@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/Groq-Whisper-orange?style=flat">
 </p>
 
-🔗 **نسخه آنلاین:** https://lflow.kiaa.loc.cc
+🔗 **نسخه آنلاین:** https://lflow.kia.loc.cc
 
 📱 **اپلیکیشن اندروید (متن‌باز):**
 https://github.com/kiaashkan/LectureFlow-app
