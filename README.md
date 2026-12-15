@@ -15,7 +15,7 @@ Built for students, researchers, educators, and anyone who needs a lecture as te
 ![LectureFlow](https://img.shields.io/badge/Cloudflare-Workers-F38020?style=flat&logo=cloudflare)
 ![Groq](https://img.shields.io/badge/Groq-Whisper-orange?style=flat)
 
-🔗 **Live Demo:** [lflow.kiaa.loc.cc](https://lflow.kiaa.loc.cc)
+🔗 **Live Demo:** [lflow.kia.loc.cc](https://lflow.kia.loc.cc)
 
 📱 **Android App (Open Source):**
 https://github.com/kiaashkan/LectureFlow-app
