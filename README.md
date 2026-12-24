@@ -17,7 +17,7 @@ Built for students, researchers, educators, and anyone who needs a lecture as te
 
 🔗 **Live Demo:** [lflow.kia.loc.cc](https://lflow.kia.loc.cc)
 
-📱 **Android App (Open Source):**
+📱 **Android App:**
 https://github.com/kiaashkan/LectureFlow-app
 
 ---
@@ -30,7 +30,7 @@ https://github.com/kiaashkan/LectureFlow-app
 * 🗣 **English transcription** — voice-to-text is in English; the interface itself is available in 11 languages
 * ⏱ **Long recordings** — files are automatically split into chunks in the browser, so hour-long lectures are no problem
 * 📋 **Copy & download** — copy the transcript, or download it as a `.txt` file or PDF
-* 📱 **Android app available** — open-source Android client
+* 📱 **Android app available** — Android client for LectureFlow
 * 🌙 **Dark / Light mode**
 * 📱 **Mobile friendly**
 * ☁️ **Serverless deployment on Cloudflare Workers**
@@ -54,7 +54,7 @@ Full Transcript — copy it, or download .txt / PDF
 ```
 ## Android App
 
-LectureFlow is also available as an open-source Android application.
+LectureFlow is also available as an Android application.
 
 Repository:
 
@@ -167,14 +167,3 @@ KiA Ashkan
 
 Telegram:
 https://t.me/kiaashkan
-
-## ❤️ Support LectureFlow
-
-LectureFlow is free. If it helps you and you'd like to support its development, you can donate here:
-
-- **Coin:** GRAM
-- **Network:** TON — please send **only GRAM on the TON network** to this address. Sending a different coin, or using a different network, will lose the funds.
-
-```
-UQB6Wphj-CHN1kSwU5fzgMUval6SdJljEhX-52q5qP-yKbTg
-```
